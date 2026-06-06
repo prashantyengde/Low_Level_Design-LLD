@@ -1,5 +1,5 @@
 package com.lld.parkinglot.enums;
 
-public class VehicleType {
-
+public enum VehicleType {
+    CAR, BIKE, TRUCK
 }

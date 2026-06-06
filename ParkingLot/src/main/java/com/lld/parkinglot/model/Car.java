@@ -1,5 +1,9 @@
 package com.lld.parkinglot.model;
 
-public class Car {
+import com.lld.parkinglot.enums.VehicleType;
 
+public class Car extends Vehicle {
+    public Car(String regNo) {
+        super(regNo, VehicleType.CAR);
+    }
 }
